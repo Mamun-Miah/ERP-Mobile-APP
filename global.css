@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --forest: #0F3D2E;
+    --cream: #FAF7F0;
+    --amber: #E8A33D;
+    --rose: #C4543A;
+    --mint: #2F8F6E;
+    --ink: #0E1A14;
+    --ink-muted: #7A8A82;
+    --paper: #F4EFE3;
+    
+    --background: var(--cream);
+    --foreground: var(--ink);
+    --card: var(--paper);
+    --card-foreground: var(--ink);
+    --popover: var(--paper);
+    --popover-foreground: var(--ink);
+    --primary: var(--forest);
+    --primary-foreground: #ffffff;
+    --secondary: var(--paper);
+    --secondary-foreground: var(--ink);
+    --muted: var(--paper);
+    --muted-foreground: var(--ink-muted);
+    --accent: var(--amber);
+    --accent-foreground: var(--ink);
+    --destructive: var(--rose);
+    --destructive-foreground: #ffffff;
+    --border: #e4e4e7;
+    --input: #e4e4e7;
+    --ring: var(--forest);
+    --radius: 10px;
+    
+    --chart-1: var(--forest);
+    --chart-2: var(--mint);
+    --chart-3: var(--amber);
+    --chart-4: var(--rose);
+    --chart-5: var(--ink-muted);
+  }
+
+  .dark {
+    --background: var(--ink);
+    --foreground: var(--cream);
+    --card: #1A2B23;
+    --card-foreground: var(--cream);
+    --popover: #1A2B23;
+    --popover-foreground: var(--cream);
+    --primary: var(--mint);
+    --primary-foreground: #ffffff;
+    --secondary: #1A2B23;
+    --secondary-foreground: var(--cream);
+    --muted: #1A2B23;
+    --muted-foreground: #8A9A92;
+    --accent: var(--amber);
+    --accent-foreground: var(--ink);
+    --destructive: var(--rose);
+    --destructive-foreground: #ffffff;
+    --border: #2A3B33;
+    --input: #2A3B33;
+    --ring: var(--mint);
+    
+    --chart-1: var(--mint);
+    --chart-2: var(--forest);
+    --chart-3: var(--amber);
+    --chart-4: var(--rose);
+    --chart-5: #8A9A92;
+  }
+}
